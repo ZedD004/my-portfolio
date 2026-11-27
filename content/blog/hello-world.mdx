@@ -1,0 +1,43 @@
+---
+type: "article"
+title: "Hello World — Building My Portfolio"
+date: "2026-11-20"
+summary: "The story behind this site: the stack, the design decisions, and why I chose a Bento-grid layout over a traditional portfolio."
+tags: ["meta", "next.js", "design"]
+mood: "focused"
+draft: false
+---
+
+# Hello World
+
+Welcome to my corner of the internet. This is the first long-form log on my portfolio — a place where I'll write about code, creativity, and whatever's living rent-free in my head.
+
+## Why a Bento Grid?
+
+Traditional portfolio sites follow a predictable formula: hero → projects → contact. That works. But I wanted something that felt more like a **living dashboard** — a glanceable snapshot of who I am and what I'm working on.
+
+The Bento grid pattern lets me pack rich, varied content into a visually cohesive layout without forcing a rigid reading order.
+
+## The Stack
+
+```ts
+// The key pieces
+const stack = {
+  framework:  'Next.js 16 (App Router)',
+  language:   'TypeScript',
+  styling:    'Tailwind CSS v4',
+  animation:  'Framer Motion',
+  blog:       'next-mdx-remote + gray-matter',
+  hosting:    'Vercel (planned)',
+};
+```
+
+## Security-First from Day One
+
+Even a static portfolio needs care:
+
+- **CSP headers** prevent script injection if any dependency is ever compromised.
+- **`rel="noopener noreferrer"`** on every external link keeps my `window.opener` private.
+- **Slug validation** in the blog route ensures nobody can craft a `../../etc/passwd`-style URL to probe my filesystem.
+
+Stay tuned.
